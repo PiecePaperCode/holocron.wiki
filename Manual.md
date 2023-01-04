@@ -6,19 +6,19 @@ Welcome to the manual for the Holocron software, a tool for organizing and runni
 
 The Players tab allows you to add and remove players from the tournament. To add a player, simply enter their name and click the "Add Player" button. You can also remove a player by clicking the "Remove" button next to their name.
 
-![Players tab screenshot](https://github.com/PiecePaperCode/holocron/blob/main/img/players.png?raw=true){:width="200"}
+![Players tab screenshot](https://github.com/PiecePaperCode/holocron/blob/main/img/players.png?raw=true)
 
 ## Tournaments Tab
 
 The Tournaments tab is where you can generate and view the pairings for each round of the tournament. To generate pairings, click the "Generate Pairings" button. The software will use the Swiss pairing system to match players with the same number of event points, while also avoiding rematches and giving byes to the lowest-ranked players who have not yet received a bye.
 
-![Tournaments tab screenshot](https://github.com/PiecePaperCode/holocron/blob/main/img/tournament.png?raw=true){:width="200"}
+![Tournaments tab screenshot](https://github.com/PiecePaperCode/holocron/blob/main/img/tournament.png?raw=true)
 
 ## Ranking Tab
 
 The Ranking tab displays the current rankings for all players in the tournament. The rankings are determined by the number of event points each player has earned.
 
-![Ranking tab screenshot](https://github.com/PiecePaperCode/holocron/blob/main/img/ranking.png?raw=true){:width="200"}
+![Ranking tab screenshot](https://github.com/PiecePaperCode/holocron/blob/main/img/ranking.png?raw=true)
 
 ## Additional Notes
 
