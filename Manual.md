@@ -20,6 +20,13 @@ The Ranking tab displays the current rankings for all players in the tournament.
 
 ![Ranking tab screenshot](https://github.com/PiecePaperCode/holocron/blob/main/img/ranking.png?raw=true)
 
+## Export Tab
+
+The Export tab allows you to export tournament data as JSON for use with ListFortress. To export the data, click the "Export to JSON" button. This will generate a file containing all of the tournament data, including player names and rankings, pairings, and results. This file can be used to create ListFortress tournaments or to share tournament results with others.
+
+![Export tab screenshot](https://github.com/PiecePaperCode/holocron/blob/develop/img/export.png?raw=true)
+
+
 ## Additional Notes
 
 - Players can be added and removed dynamically during the tournament, and the pairings will be updated accordingly.
